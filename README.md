@@ -5,7 +5,6 @@ Bài tập lập trình Game với Unity – Chương 1: Giới thiệu & Công 
 ## Thông tin sinh viên
 - **Họ và tên:** Nguyễn Quang Huy
 - **Mã sinh viên:** BIT230197
-- **Lớp:** `[Điền tên lớp của bạn]`
 - **Phiên bản Unity:** Unity 6 (`6000.6.12f1`)
 
 ## Cách chơi
